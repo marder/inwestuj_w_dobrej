@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 976px;
+  --breakpoint-xl: 1440px;
+
+  /* NEW "CLEAN CORPORATE" PALETTE */
+  
+  /* Primary Accent: Professional Red (Inspired by Coat of Arms) */
+  --color-navyBlue: hsl(354, 70%, 45%); 
+  
+  /* Secondary Accent: Dark Slate / Charcoal for Text & Contrast */
+  --color-yellowMain: hsl(215, 25%, 27%);
+  
+  /* Backgrounds & UI Elements: Grays */
+  --color-gold: hsl(210, 20%, 98%); /* Very Light Gray */
+  --color-darkGold: hsl(210, 10%, 90%); /* Light Gray Border */
+
+  /* Typography */
+  --font-Rubik: "Montserrat", sans-serif;
+  --font-body: "Lato", sans-serif;
+}
+
+/* Global Styles */
+body {
+  font-family: "Lato", sans-serif;
+  color: #1F2937; /* Gray-800 */
+  background-color: #FFFFFF;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Scrollbar styling for better UX */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(354, 70%, 45%);
+}
+
+/* Hamburger Menu */
+.hamburger span {
+  background: #1F2937;
+}
+
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background: #1F2937;
+  transform: rotate(0);
+  transition: all 0.5s;
+}
+
+.hamburger-middle {
+  transform: translateY(7px);
+}
+
+.hamburger-bottom {
+  transform: translateY(14px);
+}
+
+.open .hamburger-top {
+  transform: rotate(45deg) translateY(6px) translate(6px);
+  background: hsl(354, 70%, 45%);
+}
+
+.open .hamburger-middle {
+  display: none;
+}
+
+.open .hamburger-bottom {
+  transform: rotate(-45deg) translateY(6px) translate(-6px);
+  background: hsl(354, 70%, 45%);
+}
